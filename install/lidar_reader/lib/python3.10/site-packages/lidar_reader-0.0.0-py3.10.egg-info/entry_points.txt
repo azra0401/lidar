@@ -1,0 +1,3 @@
+[console_scripts]
+lidar_reader = lidar_reader.lidar_reader_node:main
+

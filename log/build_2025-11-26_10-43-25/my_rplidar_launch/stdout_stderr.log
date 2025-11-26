@@ -1,0 +1,23 @@
+running egg_info
+creating ../../build/my_rplidar_launch/my_rplidar_launch.egg-info
+writing ../../build/my_rplidar_launch/my_rplidar_launch.egg-info/PKG-INFO
+writing dependency_links to ../../build/my_rplidar_launch/my_rplidar_launch.egg-info/dependency_links.txt
+writing requirements to ../../build/my_rplidar_launch/my_rplidar_launch.egg-info/requires.txt
+writing top-level names to ../../build/my_rplidar_launch/my_rplidar_launch.egg-info/top_level.txt
+writing manifest file '../../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'
+reading manifest file '../../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'
+writing manifest file '../../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'
+running build
+running install
+running install_data
+creating /home/azra/ros2_ws/install/my_rplidar_launch/share/ament_index
+creating /home/azra/ros2_ws/install/my_rplidar_launch/share/ament_index/resource_index
+creating /home/azra/ros2_ws/install/my_rplidar_launch/share/ament_index/resource_index/packages
+copying resource/my_rplidar_launch -> /home/azra/ros2_ws/install/my_rplidar_launch/share/ament_index/resource_index/packages
+copying package.xml -> /home/azra/ros2_ws/install/my_rplidar_launch/share/my_rplidar_launch
+creating /home/azra/ros2_ws/install/my_rplidar_launch/share/my_rplidar_launch/launch
+copying launch/rplidar_a2.launch.py -> /home/azra/ros2_ws/install/my_rplidar_launch/share/my_rplidar_launch/launch
+running install_egg_info
+Copying ../../build/my_rplidar_launch/my_rplidar_launch.egg-info to /home/azra/ros2_ws/install/my_rplidar_launch/lib/python3.10/site-packages/my_rplidar_launch-0.0.0-py3.10.egg-info
+running install_scripts
+writing list of installed files to '/home/azra/ros2_ws/build/my_rplidar_launch/install.log'
