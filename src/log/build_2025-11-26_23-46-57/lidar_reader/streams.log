@@ -1,0 +1,31 @@
+[0.639s] Invoking command in '/home/azra/ros2_ws/src/lidar_reader': PYTHONPATH=/home/azra/ros2_ws/src/build/lidar_reader/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/lidar_reader build --build-base /home/azra/ros2_ws/src/build/lidar_reader/build install --record /home/azra/ros2_ws/src/build/lidar_reader/install.log --single-version-externally-managed
+[0.732s] running egg_info
+[0.733s] creating ../build/lidar_reader/lidar_reader.egg-info
+[0.733s] writing ../build/lidar_reader/lidar_reader.egg-info/PKG-INFO
+[0.733s] writing dependency_links to ../build/lidar_reader/lidar_reader.egg-info/dependency_links.txt
+[0.733s] writing entry points to ../build/lidar_reader/lidar_reader.egg-info/entry_points.txt
+[0.734s] writing requirements to ../build/lidar_reader/lidar_reader.egg-info/requires.txt
+[0.734s] writing top-level names to ../build/lidar_reader/lidar_reader.egg-info/top_level.txt
+[0.734s] writing manifest file '../build/lidar_reader/lidar_reader.egg-info/SOURCES.txt'
+[0.734s] reading manifest file '../build/lidar_reader/lidar_reader.egg-info/SOURCES.txt'
+[0.734s] writing manifest file '../build/lidar_reader/lidar_reader.egg-info/SOURCES.txt'
+[0.736s] running build
+[0.736s] running build_py
+[0.736s] creating /home/azra/ros2_ws/src/build/lidar_reader/build
+[0.736s] creating /home/azra/ros2_ws/src/build/lidar_reader/build/lib
+[0.736s] creating /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader
+[0.736s] copying lidar_reader/__init__.py -> /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader
+[0.736s] copying lidar_reader/lidar_reader_node.py -> /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader
+[0.736s] running install
+[0.736s] running install_lib
+[0.738s] creating /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader
+[0.738s] copying /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader/__init__.py -> /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader
+[0.738s] copying /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader/lidar_reader_node.py -> /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader
+[0.738s] byte-compiling /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader/__init__.py to __init__.cpython-310.pyc
+[0.738s] byte-compiling /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader/lidar_reader_node.py to lidar_reader_node.cpython-310.pyc
+[0.738s] running install_egg_info
+[0.741s] Copying ../build/lidar_reader/lidar_reader.egg-info to /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader-0.0.0-py3.10.egg-info
+[0.741s] running install_scripts
+[0.750s] Installing lidar_reader script to /home/azra/ros2_ws/src/install/lidar_reader/lib/lidar_reader
+[0.750s] writing list of installed files to '/home/azra/ros2_ws/src/build/lidar_reader/install.log'
+[0.792s] Invoked command in '/home/azra/ros2_ws/src/lidar_reader' returned '0': PYTHONPATH=/home/azra/ros2_ws/src/build/lidar_reader/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/lidar_reader build --build-base /home/azra/ros2_ws/src/build/lidar_reader/build install --record /home/azra/ros2_ws/src/build/lidar_reader/install.log --single-version-externally-managed

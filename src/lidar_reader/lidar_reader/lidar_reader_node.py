@@ -10,7 +10,7 @@ class LidarReader(Node):
             '/scan',
             self.scan_callback,
             10)
-        self.get_logger().info
+        self.get_logger().info()
 
     def scan_callback(self, msg):
         min_distance = min(msg.ranges)

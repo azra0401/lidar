@@ -1,0 +1,25 @@
+[0.611s] Invoking command in '/home/azra/ros2_ws/src/my_rplidar_launch': PYTHONPATH=/home/azra/ros2_ws/src/build/my_rplidar_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azra/ros2_ws/src/install/my_rplidar_launch/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_rplidar_launch build --build-base /home/azra/ros2_ws/src/build/my_rplidar_launch/build install --record /home/azra/ros2_ws/src/build/my_rplidar_launch/install.log --single-version-externally-managed install_data
+[0.698s] running egg_info
+[0.698s] creating ../build/my_rplidar_launch/my_rplidar_launch.egg-info
+[0.698s] writing ../build/my_rplidar_launch/my_rplidar_launch.egg-info/PKG-INFO
+[0.699s] writing dependency_links to ../build/my_rplidar_launch/my_rplidar_launch.egg-info/dependency_links.txt
+[0.699s] writing requirements to ../build/my_rplidar_launch/my_rplidar_launch.egg-info/requires.txt
+[0.700s] writing top-level names to ../build/my_rplidar_launch/my_rplidar_launch.egg-info/top_level.txt
+[0.700s] writing manifest file '../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'
+[0.704s] reading manifest file '../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'
+[0.704s] writing manifest file '../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'
+[0.704s] running build
+[0.704s] running install
+[0.704s] running install_data
+[0.704s] creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index
+[0.704s] creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index/resource_index
+[0.704s] creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index/resource_index/packages
+[0.704s] copying resource/my_rplidar_launch -> /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index/resource_index/packages
+[0.704s] copying package.xml -> /home/azra/ros2_ws/src/install/my_rplidar_launch/share/my_rplidar_launch
+[0.704s] creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/my_rplidar_launch/launch
+[0.704s] copying launch/rplidar_a2.launch.py -> /home/azra/ros2_ws/src/install/my_rplidar_launch/share/my_rplidar_launch/launch
+[0.704s] running install_egg_info
+[0.707s] Copying ../build/my_rplidar_launch/my_rplidar_launch.egg-info to /home/azra/ros2_ws/src/install/my_rplidar_launch/lib/python3.10/site-packages/my_rplidar_launch-0.0.0-py3.10.egg-info
+[0.707s] running install_scripts
+[0.718s] writing list of installed files to '/home/azra/ros2_ws/src/build/my_rplidar_launch/install.log'
+[0.730s] Invoked command in '/home/azra/ros2_ws/src/my_rplidar_launch' returned '0': PYTHONPATH=/home/azra/ros2_ws/src/build/my_rplidar_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azra/ros2_ws/src/install/my_rplidar_launch/lib/python3.10/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/my_rplidar_launch build --build-base /home/azra/ros2_ws/src/build/my_rplidar_launch/build install --record /home/azra/ros2_ws/src/build/my_rplidar_launch/install.log --single-version-externally-managed install_data

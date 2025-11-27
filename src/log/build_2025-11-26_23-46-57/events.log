@@ -1,0 +1,71 @@
+[0.000000] (-) TimerEvent: {}
+[0.000977] (lidar_reader) JobQueued: {'identifier': 'lidar_reader', 'dependencies': OrderedDict()}
+[0.001012] (my_rplidar_launch) JobQueued: {'identifier': 'my_rplidar_launch', 'dependencies': OrderedDict()}
+[0.001983] (lidar_reader) JobStarted: {'identifier': 'lidar_reader'}
+[0.036300] (my_rplidar_launch) JobStarted: {'identifier': 'my_rplidar_launch'}
+[0.135158] (-) TimerEvent: {}
+[0.236173] (-) TimerEvent: {}
+[0.336421] (-) TimerEvent: {}
+[0.437091] (-) TimerEvent: {}
+[0.537806] (-) TimerEvent: {}
+[0.638346] (-) TimerEvent: {}
+[0.640010] (lidar_reader) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/lidar_reader', 'build', '--build-base', '/home/azra/ros2_ws/src/build/lidar_reader/build', 'install', '--record', '/home/azra/ros2_ws/src/build/lidar_reader/install.log', '--single-version-externally-managed'], 'cwd': '/home/azra/ros2_ws/src/lidar_reader', 'env': {'USER': 'azra', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'HOME': '/home/azra', 'OLDPWD': '/home/azra/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1395', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'LOGNAME': 'azra', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'azra', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/azra-VirtualBox:@/tmp/.ICE-unix/1362,unix/azra-VirtualBox:/tmp/.ICE-unix/1362', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/08d337f3_f900_4b4a_a715_af23b239219b', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.0HWIG3', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/azra/ros2_ws/src/build/lidar_reader', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONPATH': '/home/azra/ros2_ws/src/build/lidar_reader/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages:'}, 'shell': False}
+[0.646223] (my_rplidar_launch) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../build/my_rplidar_launch', 'build', '--build-base', '/home/azra/ros2_ws/src/build/my_rplidar_launch/build', 'install', '--record', '/home/azra/ros2_ws/src/build/my_rplidar_launch/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/azra/ros2_ws/src/my_rplidar_launch', 'env': {'USER': 'azra', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'HOME': '/home/azra', 'OLDPWD': '/home/azra/ros2_ws', 'DESKTOP_SESSION': 'ubuntu', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'SYSTEMD_EXEC_PID': '1395', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'LOGNAME': 'azra', '_': '/usr/bin/colcon', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'azra', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/azra-VirtualBox:@/tmp/.ICE-unix/1362,unix/azra-VirtualBox:/tmp/.ICE-unix/1362', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/08d337f3_f900_4b4a_a715_af23b239219b', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.0HWIG3', 'GNOME_TERMINAL_SERVICE': ':1.110', 'SSH_AGENT_LAUNCHER': 'gnome-keyring', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/azra/ros2_ws/src/build/my_rplidar_launch', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'COLCON': '1', 'VTE_VERSION': '6800', 'PYTHONPATH': '/home/azra/ros2_ws/src/build/my_rplidar_launch/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/azra/ros2_ws/src/install/my_rplidar_launch/lib/python3.10/site-packages:'}, 'shell': False}
+[0.733848] (lidar_reader) StdoutLine: {'line': b'running egg_info\n'}
+[0.734646] (my_rplidar_launch) StdoutLine: {'line': b'running egg_info\n'}
+[0.734729] (my_rplidar_launch) StdoutLine: {'line': b'creating ../build/my_rplidar_launch/my_rplidar_launch.egg-info\n'}
+[0.734753] (my_rplidar_launch) StdoutLine: {'line': b'writing ../build/my_rplidar_launch/my_rplidar_launch.egg-info/PKG-INFO\n'}
+[0.734775] (my_rplidar_launch) StdoutLine: {'line': b'writing dependency_links to ../build/my_rplidar_launch/my_rplidar_launch.egg-info/dependency_links.txt\n'}
+[0.734858] (my_rplidar_launch) StdoutLine: {'line': b'writing requirements to ../build/my_rplidar_launch/my_rplidar_launch.egg-info/requires.txt\n'}
+[0.734901] (lidar_reader) StdoutLine: {'line': b'creating ../build/lidar_reader/lidar_reader.egg-info\n'}
+[0.734926] (lidar_reader) StdoutLine: {'line': b'writing ../build/lidar_reader/lidar_reader.egg-info/PKG-INFO\n'}
+[0.735028] (lidar_reader) StdoutLine: {'line': b'writing dependency_links to ../build/lidar_reader/lidar_reader.egg-info/dependency_links.txt\n'}
+[0.735117] (lidar_reader) StdoutLine: {'line': b'writing entry points to ../build/lidar_reader/lidar_reader.egg-info/entry_points.txt\n'}
+[0.735525] (lidar_reader) StdoutLine: {'line': b'writing requirements to ../build/lidar_reader/lidar_reader.egg-info/requires.txt\n'}
+[0.735554] (lidar_reader) StdoutLine: {'line': b'writing top-level names to ../build/lidar_reader/lidar_reader.egg-info/top_level.txt\n'}
+[0.735574] (lidar_reader) StdoutLine: {'line': b"writing manifest file '../build/lidar_reader/lidar_reader.egg-info/SOURCES.txt'\n"}
+[0.735870] (my_rplidar_launch) StdoutLine: {'line': b'writing top-level names to ../build/my_rplidar_launch/my_rplidar_launch.egg-info/top_level.txt\n'}
+[0.735908] (my_rplidar_launch) StdoutLine: {'line': b"writing manifest file '../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'\n"}
+[0.736305] (lidar_reader) StdoutLine: {'line': b"reading manifest file '../build/lidar_reader/lidar_reader.egg-info/SOURCES.txt'\n"}
+[0.736459] (lidar_reader) StdoutLine: {'line': b"writing manifest file '../build/lidar_reader/lidar_reader.egg-info/SOURCES.txt'\n"}
+[0.737774] (lidar_reader) StdoutLine: {'line': b'running build\n'}
+[0.737820] (lidar_reader) StdoutLine: {'line': b'running build_py\n'}
+[0.737840] (lidar_reader) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/build/lidar_reader/build\n'}
+[0.737859] (lidar_reader) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/build/lidar_reader/build/lib\n'}
+[0.737875] (lidar_reader) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader\n'}
+[0.737892] (lidar_reader) StdoutLine: {'line': b'copying lidar_reader/__init__.py -> /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader\n'}
+[0.737908] (lidar_reader) StdoutLine: {'line': b'copying lidar_reader/lidar_reader_node.py -> /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader\n'}
+[0.737927] (lidar_reader) StdoutLine: {'line': b'running install\n'}
+[0.737943] (lidar_reader) StdoutLine: {'line': b'running install_lib\n'}
+[0.738766] (-) TimerEvent: {}
+[0.739809] (my_rplidar_launch) StdoutLine: {'line': b"reading manifest file '../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'\n"}
+[0.739862] (my_rplidar_launch) StdoutLine: {'line': b"writing manifest file '../build/my_rplidar_launch/my_rplidar_launch.egg-info/SOURCES.txt'\n"}
+[0.739882] (my_rplidar_launch) StdoutLine: {'line': b'running build\n'}
+[0.739900] (my_rplidar_launch) StdoutLine: {'line': b'running install\n'}
+[0.739917] (my_rplidar_launch) StdoutLine: {'line': b'running install_data\n'}
+[0.739934] (my_rplidar_launch) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index\n'}
+[0.739950] (my_rplidar_launch) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index/resource_index\n'}
+[0.739967] (my_rplidar_launch) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index/resource_index/packages\n'}
+[0.739983] (my_rplidar_launch) StdoutLine: {'line': b'copying resource/my_rplidar_launch -> /home/azra/ros2_ws/src/install/my_rplidar_launch/share/ament_index/resource_index/packages\n'}
+[0.740001] (my_rplidar_launch) StdoutLine: {'line': b'copying package.xml -> /home/azra/ros2_ws/src/install/my_rplidar_launch/share/my_rplidar_launch\n'}
+[0.740016] (my_rplidar_launch) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/install/my_rplidar_launch/share/my_rplidar_launch/launch\n'}
+[0.740032] (my_rplidar_launch) StdoutLine: {'line': b'copying launch/rplidar_a2.launch.py -> /home/azra/ros2_ws/src/install/my_rplidar_launch/share/my_rplidar_launch/launch\n'}
+[0.740048] (lidar_reader) StdoutLine: {'line': b'creating /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader\n'}
+[0.740065] (lidar_reader) StdoutLine: {'line': b'copying /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader/__init__.py -> /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader\n'}
+[0.740081] (lidar_reader) StdoutLine: {'line': b'copying /home/azra/ros2_ws/src/build/lidar_reader/build/lib/lidar_reader/lidar_reader_node.py -> /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader\n'}
+[0.740098] (lidar_reader) StdoutLine: {'line': b'byte-compiling /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader/__init__.py to __init__.cpython-310.pyc\n'}
+[0.740113] (lidar_reader) StdoutLine: {'line': b'byte-compiling /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader/lidar_reader_node.py to lidar_reader_node.cpython-310.pyc\n'}
+[0.740129] (lidar_reader) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.740461] (my_rplidar_launch) StdoutLine: {'line': b'running install_egg_info\n'}
+[0.742847] (lidar_reader) StdoutLine: {'line': b'Copying ../build/lidar_reader/lidar_reader.egg-info to /home/azra/ros2_ws/src/install/lidar_reader/lib/python3.10/site-packages/lidar_reader-0.0.0-py3.10.egg-info\n'}
+[0.742975] (lidar_reader) StdoutLine: {'line': b'running install_scripts\n'}
+[0.743047] (my_rplidar_launch) StdoutLine: {'line': b'Copying ../build/my_rplidar_launch/my_rplidar_launch.egg-info to /home/azra/ros2_ws/src/install/my_rplidar_launch/lib/python3.10/site-packages/my_rplidar_launch-0.0.0-py3.10.egg-info\n'}
+[0.743117] (my_rplidar_launch) StdoutLine: {'line': b'running install_scripts\n'}
+[0.751630] (lidar_reader) StdoutLine: {'line': b'Installing lidar_reader script to /home/azra/ros2_ws/src/install/lidar_reader/lib/lidar_reader\n'}
+[0.751692] (lidar_reader) StdoutLine: {'line': b"writing list of installed files to '/home/azra/ros2_ws/src/build/lidar_reader/install.log'\n"}
+[0.754232] (my_rplidar_launch) StdoutLine: {'line': b"writing list of installed files to '/home/azra/ros2_ws/src/build/my_rplidar_launch/install.log'\n"}
+[0.764999] (my_rplidar_launch) CommandEnded: {'returncode': 0}
+[0.793907] (my_rplidar_launch) JobEnded: {'identifier': 'my_rplidar_launch', 'rc': 0}
+[0.794154] (lidar_reader) CommandEnded: {'returncode': 0}
+[0.797236] (lidar_reader) JobEnded: {'identifier': 'lidar_reader', 'rc': 0}
+[0.800250] (-) EventReactorShutdown: {}
